@@ -1,0 +1,34 @@
+# Python environment and caches
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local environment file
+.env
+.env.local
+.env.development
+.env.production
+
+# Runtime artifacts
+phishguard_logs.db
+
+# Large generated artifacts
+phishing_model.pkl
+email_model_meta.pkl
+url_model_metadata.json
+email_model_metadata.json
+url_model_evaluation.json
+email_model_evaluation.json
+distilbert_email_model/
+*.safetensors
+*.pt
+*.pth
+checkpoint-*/
+
+# VS Code settings
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/

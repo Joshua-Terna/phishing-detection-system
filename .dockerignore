@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.git/
+.env
+phishguard_logs.db
+distilbert_email_model/
+phishing_model.pkl
+*.safetensors
+*.pt
+*.pth
+url_model_metadata.json
+email_model_metadata.json
+url_model_evaluation.json
+email_model_evaluation.json
